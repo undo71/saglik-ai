@@ -1,0 +1,102 @@
+[
+  {
+    "ad": "Normal Cilt",
+    "risk": "Düşük",
+    "renk": "#28a745",
+    "bg": "#d4edda",
+    "aciklama": "Cilt sağlıklı görünüyor.",
+    "oneri": "Düzenli cilt bakımına devam edin.",
+    "skor": "10.6",
+    "zaman": "19/04/2026 18:25",
+    "id": "182531"
+  },
+  {
+    "ad": "Normal Cilt",
+    "risk": "Düşük",
+    "renk": "#28a745",
+    "bg": "#d4edda",
+    "aciklama": "Cilt sağlıklı görünüyor.",
+    "oneri": "Düzenli cilt bakımına devam edin.",
+    "skor": "18.9",
+    "zaman": "19/04/2026 18:30",
+    "id": "183036"
+  },
+  {
+    "ad": "Normal Cilt",
+    "risk": "Düşük",
+    "renk": "#28a745",
+    "bg": "#d4edda",
+    "aciklama": "Cilt sağlıklı görünüyor.",
+    "oneri": "Düzenli cilt bakımına devam edin.",
+    "skor": "10.7",
+    "zaman": "19/04/2026 18:31",
+    "id": "183129"
+  },
+  {
+    "ad": "Normal Cilt",
+    "risk": "Düşük",
+    "renk": "#28a745",
+    "bg": "#d4edda",
+    "aciklama": "Cilt sağlıklı görünüyor.",
+    "oneri": "Düzenli cilt bakımına devam edin.",
+    "skor": "10.2",
+    "zaman": "19/04/2026 18:31",
+    "id": "183155"
+  },
+  {
+    "ad": "Normal Cilt",
+    "risk": "Düşük",
+    "renk": "#28a745",
+    "bg": "#d4edda",
+    "aciklama": "Cilt sağlıklı görünüyor.",
+    "oneri": "Düzenli cilt bakımına devam edin.",
+    "skor": "9.8",
+    "zaman": "19/04/2026 18:32",
+    "id": "183211"
+  },
+  {
+    "ad": "Egzama",
+    "risk": "Orta",
+    "renk": "#fd7e14",
+    "bg": "#fff3cd",
+    "aciklama": "Egzama belirtileri olabilir.",
+    "oneri": "Nemlendiriciler kullanın, dermatologa danışın.",
+    "skor": "26.6",
+    "zaman": "19/04/2026 18:32",
+    "id": "183234"
+  },
+  {
+    "ad": "Egzama",
+    "risk": "Orta",
+    "renk": "#fd7e14",
+    "bg": "#fff3cd",
+    "aciklama": "Egzama belirtileri olabilir.",
+    "oneri": "Nemlendiriciler kullanın, dermatologa danışın.",
+    "skor": "26.7",
+    "zaman": "19/04/2026 18:34",
+    "id": "183444",
+    "hasta_ad": "ali ekber çivi",
+    "yas": "18",
+    "cinsiyet": "Erkek",
+    "bolge": "Yüz",
+    "sure": "1 haftadan az",
+    "carpan": "1.2"
+  },
+  {
+    "ad": "Normal Cilt",
+    "risk": "Düşük",
+    "renk": "#28a745",
+    "bg": "#d4edda",
+    "aciklama": "Cilt sağlıklı görünüyor.",
+    "oneri": "Düzenli cilt bakımına devam edin.",
+    "skor": "11.2",
+    "zaman": "19/04/2026 19:19",
+    "id": "191943",
+    "hasta_ad": "ali ekber çivi",
+    "yas": "18",
+    "cinsiyet": "Erkek",
+    "bolge": "Yüz",
+    "sure": "1 haftadan az",
+    "carpan": "1.2"
+  }
+]
